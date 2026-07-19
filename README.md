@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains the QA deliverables completed as part of the **Associate QA Engineer Practical Exercise** for the Delivergate Webshop application.
+This repository contains the QA deliverables for the Delivergate Webshop application.
 
 The testing focused on evaluating the application's functionality, API behaviour, usability, cross-browser compatibility, and responsive design to identify defects and assess overall product quality.
 
@@ -53,7 +53,6 @@ The following areas were tested:
 - Google Chrome
 - Microsoft Edge
 - Android Mobile Device
-- Postman
 - Microsoft Excel
 - Microsoft Word
 
